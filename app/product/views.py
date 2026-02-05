@@ -87,7 +87,7 @@ class ProductCreateSerializer(serializers.ModelSerializer):
         if len(value) < 3:
             raise serializers.ValidationError("Название должно содержать не менее 3 символов.")
         return value
-
+еекук
     def validate_price(self, value):
         if value <= 0:
             raise serializers.ValidationError("Цена должна быть положительной.")
@@ -108,7 +108,7 @@ class ProductCreateSerializer(serializers.ModelSerializer):
             raise serializers.ValidationError("Модель не соответствует категории.")
 
         return attrs
-    
+    еукее
 
     def create(self, validated_data):
         images_data = validated_data.pop('images', [])
@@ -118,3 +118,4 @@ class ProductCreateSerializer(serializers.ModelSerializer):
             ProductImage.objects.create(product=product, image=img)
 
         return product
+кеукеуке
